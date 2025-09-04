@@ -30,11 +30,6 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		0B04CF7D2E698AED0052A388 /* Mesotes */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = Mesotes;
-			sourceTree = "<group>";
-		};
 		0B04CF8C2E698AEE0052A388 /* MesotesTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = MesotesTests;
@@ -43,6 +38,11 @@
 		0B04CF962E698AEE0052A388 /* MesotesUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = MesotesUITests;
+			sourceTree = "<group>";
+		};
+		0B04CFB72E698BD20052A388 /* Mesotes */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Mesotes;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -75,7 +75,7 @@
 		0B04CF722E698AED0052A388 = {
 			isa = PBXGroup;
 			children = (
-				0B04CF7D2E698AED0052A388 /* Mesotes */,
+				0B04CFB72E698BD20052A388 /* Mesotes */,
 				0B04CF8C2E698AEE0052A388 /* MesotesTests */,
 				0B04CF962E698AEE0052A388 /* MesotesUITests */,
 				0B04CF7C2E698AED0052A388 /* Products */,
@@ -108,7 +108,7 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				0B04CF7D2E698AED0052A388 /* Mesotes */,
+				0B04CFB72E698BD20052A388 /* Mesotes */,
 			);
 			name = Mesotes;
 			packageProductDependencies = (
