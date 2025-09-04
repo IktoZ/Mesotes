@@ -1,4 +1,3 @@
-cat > README.md <<'EOF'
 # Mesotes
 
 **Mesotes** (Μεσότης), inspired by Aristotle’s *golden mean*, is a macOS menu bar app
